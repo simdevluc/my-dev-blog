@@ -13,6 +13,9 @@ const config: Config = {
   tagline: 'Project Phoenix',
   favicon: 'img/favicon.ico',
 
+  // Explicitly set the trailingSlash due to warning when running `npm run build`
+  trailingSlash: 'true',
+
   // Set the production url of your site here
   url: process.env.DEPLOYMENT_URL ?? "https://simdevluc.github.io",
   // Set the /<baseUrl>/ pathname under which your site is served
